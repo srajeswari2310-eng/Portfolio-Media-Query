@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="icon"  href="logo.png">
+</head>
+<body>
+
+    
+  <div class="header">
+      <img src="profile.png" alt="pic1" height="100px" weight="100px">   
+      <div>
+        <h1>RAJESWARI  L</h1>
+        <p>Software Developer , Frontend & BackSend Developer </p>       
+        <a class="animated-button" href="#about">
+        </a>
+    </div>         
+   </div>
+
+  <div id="mySidenav" class="sidenav">
+  <a href="#about_details" id="about">About <i class="fa-solid fa-house"></i></a>
+  <a href="#project_details" id="project">Projects <img src="project.png" style="width: 30px; height:20px;"> </a>
+  <a href="#skill_details" id="skill">Skills <img src="skill.png" style="width: 40px; height:20px; margin-left: 9px;"> </a>
+  <a href="#contact_details" id="contact">Contact <i class="fa-solid fa-message"></i></a>
+  </div>  
+
+<div class="main">
+
+    <h2 class="heading">About Me </h2>   
+    <div id="about_details">       
+        <div class="about_dec">
+        <p>I'm a web developer specializing in building fast, responsive, and user-friendly websites.<br>
+            With experience in HTML, CSS, JavaScript, and modern frameworks like React and Node.js, <br>
+            I focus on creating clean, maintainable code and intuitive user experiences.<br>
+        </p>
+            <p>I enjoy collaborating with teams, solving real-world problems through technology,
+            and continuously improving my skills. When I’m not coding, you’ll probably find me <br>
+            exploring new design trends or experimenting with side projects. I enjoy building things <br>
+            that make life easier for users!</p>
+            </div>
+        
+    </div>
+
+    <h2 class="heading">Project</h2>
+    <div id="project_details">
+        
+        <div class="project_dec">
+            <h3>Payroll_Pro</h3>
+            <p>Automated tool for Finance Department, It deals with the Complete Payroll process
+                it includes Pay Slip, Form 16, Form 16A, Form 3A, Form 12B, Form 12BA, Tax Computation sheet,
+                Monthly Report, Quarterly report, Monthly compare, Statistical Repor
+            </p>
+        </div>
+
+            <div class="project_dec">
+            <h3>Purchase_Pro</h3>
+            <p>Automated tool for our Company to the  Procurement Team , It deals with the Buyers and Suppliers 
+                of Chemical products, the team acts as a inter mediator between the Buyers and Suppliers</p>
+        </div>
+
+            <div class="project_dec">
+            <h3>Invensys Insight</h3>
+            <p>Invensys was a major industrial software and automation company, known for its control systems and software like Wonderware (SCADA/HMI).
+                Worked as a developer in Wonderware as FrontEnd and BackEnd developer.
+            </p>
+            </div>
+    </div>
+
+
+
+    
+        
+    <h2 class="heading">My Skills</h2>        
+    <div id="skill_details">
+        <div class="skill_dec">
+            <div class="skill_head">
+                <i class="fa-solid fa-desktop fa-2xl" style="color: #B197FC;"></i>
+                <h2>Software<br>development</h2>
+            </div>
+            <div class="skill_type">
+            <p>Experienced in both functional and OOP: C#, JavaScript, TypeScript</p>
+            </div>
+        </div>
+
+        <div class="skill_dec">
+            <div class="skill_head">
+                <i class="fa-brands fa-react fa-2xl" style="color: #B197FC;"></i>
+                    <h2>Frontend,<br>development</h2>
+            </div>
+            <div class="skill_type">
+            <p>Passionate about UI/UX. Experience in HTML, CSS, 
+                            .Net, Reat and NodeJS frameworks.</p>
+            </div>
+        </div>
+
+        <div class="skill_dec">
+            <div class="skill_head">
+                <i class="fa-solid fa-database fa-2xl" style="color: #B197FC;"></i>
+                    <h2>Backend<br>development</h2>
+            </div>
+            <div class="skill_type">
+            <p>Passionate about Database. Experience in SqlServer and MongoDB</p>
+            </div>
+        </div>
+    </div>
+
+
+     <h2 class="heading">Contact Me</h2>      
+     <div id="contact_details">
+        
+        <div class="contact_dec">
+            <form method="post" id="contact_content" onsubmit="alert('Thank You for Contacting me');">           
+                <table class="contact_tab">
+                    <tr >
+                        <td class="detail_name"><label><span>*</span>Name: </label></td>
+                    </tr>
+                    <tr class="trDetail">
+                        <td class="detail">
+                        <input type="text" placeholder="Enter your FirstName" 
+                        required maxlength="30" size="30" pattern="[a-zA-Z\s]+"></td>
+                    </tr>
+
+
+                    <tr >
+                        <td class="detail_name"><label><span>*</span>Contact No:  </label></td>
+                    </tr>
+                    <tr class="trDetai">
+                       <td class="detail"><input type="number" 
+                        placeholder="Enter your Contact" required maxlength="10"></td>
+                    </tr>
+
+                    <tr >
+                        <td class="detail_name"><label><span>*</span>Email:  </label></td>
+                    </tr>
+                    <tr class="trDetai">
+                       <td class="detail"><input type="email" placeholder="Enter Email" required maxlength="50" size="50"
+                        pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$"></td>
+                    </tr>
+                    
+                    <tr >
+                        <td>
+                            <button type="submit">Submit</button>   
+                        </td>
+                    </tr>                    
+                </table>
+
+                
+
+            
+
+            </form>       
+       
+        </div>
+    </div>   
+
+       <div id="footer">
+        <div class="footer-section-legal">
+        <i class="fa-brands fa-facebook fa-2xl" style="color: #B197FC;"></i> 
+        <i class="fa-brands fa-linkedin fa-2xl" style="color: #B197FC;"></i>
+        <i class="fa-brands fa-square-twitter fa-2xl" style="color: #B197FC;"></i>
+        <p>&copy; 2025 Rajeswari L | All Rights Reserved.</p>
+        </div>
+        </div>
+  
+ 
+
+</div>
+
+    
+    
+</body>
+</html>

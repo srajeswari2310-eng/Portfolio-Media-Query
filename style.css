@@ -1,0 +1,306 @@
+@import url("https://fonts.googleapis.com/css?family=Sofia");
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: aliceblue;
+    color: rgb(37, 34, 34);
+}
+#mySidenav a {
+  position: fixed;
+  left: -80px;
+  transition: 0.3s;
+  padding: 15px;
+  width: 100px;
+  text-decoration: none;
+  font-size: 20px;
+  color:  rgb(37, 34, 34);
+  border-radius: 0 5px 5px 0;
+   background-color: rgb(131, 124, 124);
+
+}
+
+#mySidenav a:hover {
+  left: 0;
+}
+
+#about i {
+  margin-left: 20px;
+}
+
+#contact i {
+  margin-left: 10px;
+}
+
+#about {
+  top: 140px;
+}
+
+#project{
+  top: 200px;
+}
+
+#skill {
+  top: 260px;
+}
+
+#contact {
+  top: 320px;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    gap: 10px;
+   margin-top: 120px;
+   margin-left: 10%;
+    padding: 10px;
+    height: 100vh;
+    /* border: 2px solid black; */
+    width: 80%;
+
+}
+ 
+
+.heading{
+   margin-top: 20px;
+   margin-left: 30px;
+}
+
+
+
+.about_dec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 2px solid gray;
+    box-shadow: 10px 10px;
+    border-radius: 15px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 40px;
+    margin-right: 10px;
+    animation: boder_box 1s linear infinite;         
+}
+
+
+
+
+.about_dec p{
+    padding-top: 30px;
+    font-size: 20px;
+    text-indent: 40px;
+}
+
+.header{
+    top:0;
+    font-family: "Sofia", sans-serif;
+    position:fixed;
+    height: 120px;  
+    display: flex;
+    justify-content:flex-start;
+    width: 100%;
+    align-items: center;    
+    background-color: rgb(131, 124, 124);
+}
+
+.header div{
+    left: 40%;
+    position: absolute;
+    text-align: center;
+}
+
+.header img{
+    margin-left: 20px;
+    animation: profile_image 5s linear infinite;         
+}
+
+@keyframes profile_image {
+    0%{
+      
+      width: 100px;
+
+    }
+     50%{
+      width: 110px;
+
+    }
+     100%{
+       width: 100px;
+
+    }
+}
+
+@keyframes boder_box {
+    0%{
+      
+      box-shadow: 10px 10px;
+      
+
+    }
+    50%{
+       box-shadow:none;
+
+    }
+     100%{
+       box-shadow: 10px 10px;
+
+    }
+}
+
+#project_details {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    justify-content: center;
+    grid-auto-flow: column;
+    
+}
+
+.project_dec
+{
+    padding: 20px;
+    border: 2px solid gray;
+    box-shadow: 10px 10px;
+    border-radius: 15px;
+   animation: boder_box 1s linear infinite;  
+
+}
+
+.project_dec h3{
+     text-shadow: 1px 1px;
+}
+
+.project_dec p{
+    padding-top: 30px;
+    font-size: large;
+    text-indent: 40px;
+   
+}
+
+#skill_details {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    justify-content: center;
+    
+}
+
+.skill_dec
+{
+    padding: 20px;
+    border: 2px solid gray;
+    box-shadow: 10px 10px;
+    border-radius: 15px;
+    animation: boder_box 1s linear infinite;  
+
+}
+
+.skill_head{
+  display: flex;
+  align-items: center;
+}
+
+.skill_head h2{
+  margin-left: 20px;
+}
+
+.skill_type {
+ font-size: large;
+  margin-top: 30px;
+ 
+}
+
+.contact_dec{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 2px solid gray;
+    box-shadow: 10px 10px;
+    border-radius: 15px;
+    width: 100%;
+    padding: 10px;
+    margin-right: 10px;
+    animation: boder_box 1s linear infinite;         
+}
+
+.contact_tab {
+  padding: 20px;
+}
+
+.detail_name {
+  padding: 10px;
+
+}
+
+.detail {
+  padding: 10px;
+  margin-right: 40px;
+}
+
+label {
+  font-size: large;
+}
+
+input {
+  padding: 10px;
+  width: 400px;
+  border: 1px solid wheat;
+  border-radius: 15px;
+}
+
+textarea {
+  padding: 10px;
+  width: 400px;
+  border: 1px solid wheat;
+  border-radius: 15px;
+  height: 150px;
+}
+
+.detail_name span{
+  color: red;
+}
+
+button {
+  padding: 10px;
+  width: 100px;
+  border: 2px solid wheat;
+  box-shadow: 3px 3px gray;
+  border-radius: 15px;
+  background-color: violet;
+  color: blue;
+  font-size: medium;
+  margin-top: 20px;
+  margin-left: 50%;
+}
+
+button:hover{
+   transform: scale(1.5);
+    cursor:pointer;
+}
+
+#footer{
+    font-family: "Sofia", sans-serif;
+    height: 100px;
+    display: flex;
+    justify-content:center;
+    width: 100%;
+    align-items: center;    
+    background-color: rgb(131, 124, 124);
+}
+
+#email{
+  float: right;
+}
+
+.footer-section-legal{
+    text-align: center;
+}
+
+
+
+
+
+
